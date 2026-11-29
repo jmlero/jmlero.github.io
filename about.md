@@ -37,7 +37,6 @@ I write about this in [Filter the noise]({{ site.substack }}){:target="_blank" r
         <dt>Certifications</dt><dd>6× AWS, 4× CNCF, Anthropic</dd>
         <dt>Recognition</dt><dd>Winner, AI Platform Hackathon</dd>
         <dt>Speaking</dt><dd>DSC DACH 2026</dd>
-        <dt>Languages</dt><dd>Spanish, English, German (learning)</dd>
     </dl>
 </aside>
 </div>
