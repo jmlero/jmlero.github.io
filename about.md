@@ -34,8 +34,7 @@ I write about this in [Filter the noise]({{ site.substack }}){:target="_blank" r
         <dt>Based in</dt><dd>Vienna, Austria</dd>
         <dt>Experience</dt><dd>17+ years in software and platform engineering</dd>
         <dt>Education</dt><dd>PhD in Computer Science</dd>
-        <dt>Certifications</dt><dd>6× AWS, 4× CNCF, Anthropic</dd>
-        <dt>Recognition</dt><dd>Winner, AI Platform Hackathon</dd>
+        <dt>Certifications</dt><dd>6× AWS, 4× CNCF</dd>
         <dt>Speaking</dt><dd>DSC DACH 2026</dd>
     </dl>
 </aside>

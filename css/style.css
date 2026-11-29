@@ -117,7 +117,7 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; }
 
 /* Proof strip */
 .proof { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--bg-alt); }
-.proof-grid { display: grid; grid-template-columns: repeat(5, 1fr); }
+.proof-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
 .proof-grid > div { padding: 24px 16px; border-left: 1px solid var(--line); }
 .proof-grid > div:first-child { border-left: 0; padding-left: 0; }
 .proof strong { display: block; color: var(--ink); font-size: 17px; font-weight: 700; }
@@ -281,9 +281,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.2; letter-spacing: -0.02em; }
 
 /* Responsive */
 @media (max-width: 960px) {
-  .proof-grid { grid-template-columns: repeat(3, 1fr); }
-  .proof-grid > div:nth-child(4) { border-left: 0; padding-left: 0; }
-  .proof-grid > div:nth-child(n+4) { border-top: 1px solid var(--line); }
+  .proof-grid { grid-template-columns: repeat(2, 1fr); }
+  .proof-grid > div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .proof-grid > div:nth-child(n+3) { border-top: 1px solid var(--line); }
   .pillars, .talk-list { grid-template-columns: 1fr; }
   .about-grid { grid-template-columns: 1fr; }
   .facts { position: static; }
