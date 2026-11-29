@@ -2,9 +2,18 @@
   status: Delivered
   event: DSC DACH 2026
   abstract: >
-    What happens when part of the software you maintain is written in natural language and executed by AI agents?
-    Lessons from building a spec-driven development framework used by many teams: how to organize agent context,
-    test instructions whose execution varies between runs, and keep people accountable for acceptance.
+    What happens when the software you maintain is written in natural language and executed by AI agents?
+    Lessons from building a spec-driven development framework used by teams in a large organization:
+    how to organize agent context, test instructions whose execution varies between runs, and keep people
+    accountable for acceptance decisions.
+
+- title: "Building an Agent Platform on Kubernetes: A Guide to the CNCF AI-Native Landscape"
+  status: Available
+  abstract: >
+    The CNCF AI-native landscape has more than a hundred projects covering agent runtimes, sandboxes,
+    gateways, identity and observability. Layer by layer, this vendor-neutral map shows what each project
+    does, what it does not, and how to assemble a working starting stack on Kubernetes, grounded in what
+    worked and what broke in practice.
 
 - title: "Agent Platform Engineering: Running AI Agents in Production"
   status: Available
